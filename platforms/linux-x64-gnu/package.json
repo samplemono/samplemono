@@ -1,0 +1,33 @@
+{
+  "name": "@samplemono/linux-x64-gnu",
+  "description": "Prebuilt binary package for `samplemono` on `linux-x64-gnu`.",
+  "version": "0.1.0",
+  "os": [
+    "linux"
+  ],
+  "cpu": [
+    "x64"
+  ],
+  "main": "index.node",
+  "files": [
+    "index.node"
+  ],
+  "neon": {
+    "type": "binary",
+    "rust": "x86_64-unknown-linux-gnu",
+    "node": "linux-x64-gnu",
+    "os": "linux",
+    "arch": "x64",
+    "abi": "gnu"
+  },
+  "author": "",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/samplemono/samplemono.git"
+  },
+  "bugs": {
+    "url": "https://github.com/samplemono/samplemono/issues"
+  },
+  "homepage": "https://github.com/samplemono/samplemono#readme",
+  "license": "CC0-1.0"
+}
